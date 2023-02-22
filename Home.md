@@ -1,9 +1,9 @@
-==Intro==
+## Intro
 
 Welcome to the acebook-java-template wiki!
 
-===Subheading===
+### Subheading
 
 This is just a trial page.
 
-[[Links]]
+[Links](Links)
