@@ -6,4 +6,4 @@ Welcome to the acebook-java-template wiki!
 
 This is just a trial page.
 
-[Links](Links)
+[Links]()
